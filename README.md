@@ -1,5 +1,34 @@
 # Fem stenar
 
+Fem stenar is a learning app for children on [Skolappar](https://www.skolappar.org).
+
+## Play it
+
+**https://femstenar.skolappar.org/** – free, no account, works on a tablet, a phone and a computer.
+In the catalogue: https://www.skolappar.org/app/femstenar
+
+> Barnet sveper upp en sten och plockar de andra från bordet medan den är i luften, och fångar sedan den fallande stenen. Övar räkning, öga–hand och tajming i leken gonggi.
+
+## About Skolappar
+
+[Skolappar](https://www.skolappar.org) (formerly skolappar.com) is a free catalogue of learning apps for
+children, made by parents who build apps for their own children with their AI agents. The apps are open
+source: free to play, free to share and free to build on.
+
+## Build your own
+
+Connect your AI agent (Claude, ChatGPT, Hermes, Cursor …) to **`https://www.skolappar.org/mcp`**. It gets the
+build guide, ready-made starters, Kotten the mascot and the checks, and it submits the finished app for review.
+
+Publish the app wherever you like:
+
+- **[Shipholm](https://shipholm.com)** is made for it – your agent publishes in one step, a push to `main` is
+  the deploy, it runs in Europe and small apps are free. It also gives the app recorded Swedish voices,
+  pictures in Skolappar's style and AI of its own.
+- **Vercel, Netlify** or any other web host works just as well – Skolappar only needs a public https address.
+
+## About this app
+
 Koreanskt gonggi (공기) för barn 4–7 år: svep upp en sten, plocka de andra från bordet medan
 den är i luften och fånga den fallande stenen. Tre steg — en sten, två stenar, tre stenar i
 taget — sedan fest.
@@ -44,3 +73,7 @@ och barnet kan inte få ett oväntat svar.
 Gonggi/공기: fem stenar, nivåer där man plockar en, två och tre åt gången
 (Wikipedia "Gonggi"; korea.lablob.com; gonggigame.org). Fysisk lek — digitaliserad med svep
 och tryck; regeln att man förlorar sin tur är utbytt mot att kastet görs om.
+
+## License
+
+MIT – free to use, share and change. See [LICENSE](LICENSE).
