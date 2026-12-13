@@ -736,7 +736,8 @@ function drawFest() {
   text('Bra jobbat!', W / 2, H * 0.075, s * 1.1, COL.ink);
   // igen-knapp nere till vänster
   const r = Math.min(W, H) * 0.085;
-  const cx = Math.max(r + 18, W * 0.13), cy = LAY.tableBot - r - s * 1.6;
+  const lfs = Math.max(12, s * 0.62), lw = measure('En gång till', lfs) + lfs * 1.2;
+  const cx = Math.max(r + 18, W * 0.13, LAY.tableL + lw / 2 + 8), cy = LAY.tableBot - r - s * 1.6;
   const pu = 1 + 0.035 * Math.sin(G.t * 6.2);
   ctx.save();
   ctx.shadowColor = 'rgba(60,30,10,0.30)'; ctx.shadowBlur = 14; ctx.shadowOffsetY = 5;
@@ -753,7 +754,10 @@ function drawFest() {
   ctx.lineTo(ax + r * 0.06, ay + r * 0.10);
   ctx.lineTo(ax - r * 0.28, ay + r * 0.14);
   ctx.closePath(); ctx.fillStyle = '#fff8ec'; ctx.fill();
-  text('En gång till', cx, cy + r * 1.42, s * 0.62, COL.ink);
+  // on a cream pill: dark text straight on the dark wood could not be read
+  ctx.fillStyle = 'rgba(255,248,236,0.92)';
+  rr(cx - lw / 2, cy + r * 1.42 - lfs * 0.8, lw, lfs * 1.6, lfs * 0.8); ctx.fill();
+  text('En gång till', cx, cy + r * 1.42, lfs, COL.ink);
   G.igenBtn = { x: cx, y: cy, r: r * 1.2 };
 }
 
