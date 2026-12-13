@@ -81,9 +81,9 @@ function layout() {
     bx: land ? W * 0.83 : W * 0.50,
     by: land ? tableBot - range * 0.09 : tableBot - H * 0.055,
     bowlR: R * 2.2,
-    kx: W * (land ? 0.13 : 0.16),
+    kx: land ? Math.max(W * 0.13, Math.min(W, H) * 0.10 + 70) : W * 0.16,   // clear of the home button's corner
     kfeet: tableTop + (land ? H * 0.015 : H * 0.012),
-    ksize: Math.min(W, H) * (land ? 0.20 : 0.21),
+    ksize: land ? Math.min(W, H) * 0.20 : Math.max(100, Math.min(W, H) * 0.21),   // phones: a clear size by Skolappar's guide
     hintY: land ? tableBot - range * 0.13 : tableBot - H * 0.21,
     hintX: land ? W * 0.17 : W * 0.5
   };
